@@ -29,24 +29,6 @@ dependencies:
     - type: wasm
       url: https://github.com/golemcloud/golem-ai/releases/download/v0.3.0-dev.5/golem_stt_deepgram-dev.wasm
 
-    # WebSearch providers
-    # ------------------------------------------------------------------------------------------------------------
-    ## Brave
-    # - type: wasm
-    #   url: https://github.com/golemcloud/golem-ai/releases/download/v0.3.0-dev.5/golem_web_search_brave-dev.wasm
-
-    # Google
-    - type: wasm
-      url: https://github.com/golemcloud/golem-ai/releases/download/v0.3.0-dev.5/golem_web_search_google-dev.wasm
-
-    ## Serper
-    # - type: wasm
-    #   url: https://github.com/golemcloud/golem-ai/releases/download/v0.3.0-dev.5/golem_web_search_serper-dev.wasm
-
-    ## Tavily
-    # - type: wasm
-    #   url: https://github.com/golemcloud/golem-ai/releases/download/v0.3.0-dev.5/golem_web_search_tavily-dev.wasm
-
 httpApi:
   definitions:
     transcription-api:
